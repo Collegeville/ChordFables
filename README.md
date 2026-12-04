@@ -53,7 +53,7 @@ Before a puzzle is kept, it must pass every check (FablesCore's `choiceChecks` p
 
 Each puzzle records its level, features and change types (`meta`), so difficulty can be tuned from real guesses later. The bank stores answers hidden under a salt, as EarFables does.
 
-`tools/build-bank.js` writes a year of daily puzzles from launch day. The launch is set to Monday 2026-12-07: to launch on another day, change `FIRST_DAY` (and `LAST_DAY`, a Sunday about a year on) and run `npm run bank`. The publish workflow puts only puzzles through today on the site. Unlimited puzzles are made in the browser by the same generator.
+`tools/build-bank.js` writes a year of daily puzzles from launch day. The game launched on Friday 2026-12-04, so its first puzzle is a Friday one (level 5). To launch on another day, change `FIRST_DAY` (and `LAST_DAY`, a Sunday about a year on) and run `npm run bank`. The publish workflow puts only puzzles through today on the site. Unlimited puzzles are made in the browser by the same generator.
 
 ## Working on it
 

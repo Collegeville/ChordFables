@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds the ChordFables daily bank: node tools/build-bank.js
 //
-// A year of daily puzzles from launch day, Monday 2026-12-07, through Sunday 2027-12-05: each week
+// A year of daily puzzles from launch day, Friday 2026-12-04, through Sunday 2027-12-05: each week
 // climbs from level 1 on Monday (one chord) to level 6 on Saturday, and Sunday is the level 7
 // capstone (four voices). To launch on another day, change FIRST_DAY (and LAST_DAY, a Sunday about
 // a year on) and rebuild. Every puzzle comes from gen/chord.js with
@@ -17,7 +17,7 @@ const Fables = require('../fables-core/fables.js');
 const G = require('../gen/chord.js');
 
 const SEED = 'chordfables-v1';
-const FIRST_DAY = '2026-12-07'; // launch day, a Monday
+const FIRST_DAY = '2026-12-04'; // launch day, a Friday
 const LAST_DAY = '2027-12-05'; // a Sunday
 const ROOT = join(__dirname, '..');
 

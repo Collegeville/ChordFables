@@ -114,8 +114,8 @@ test('the committed bank is exactly what the builder makes, and passes the core 
   const bank = sandbox.CHORDFABLES_BANK;
   assert.deepEqual(bank, JSON.parse(JSON.stringify(build())));
   assert.ok(Fables.validateBank(bank).ok, Fables.validateBank(bank).errors.join('\n'));
-  assert.equal(bank.daily.length, 364);
-  assert.deepEqual([bank.daily[0].date, bank.daily.at(-1).date], ['2026-12-07', '2027-12-05']);
+  assert.equal(bank.daily.length, 367);
+  assert.deepEqual([bank.daily[0].date, bank.daily[0].level, bank.daily.at(-1).date], ['2026-12-04', 5, '2027-12-05']);
   for (const p of bank.daily) {
     const level = Fables.weekday(p.date) === 0 ? 7 : Fables.weekday(p.date);
     assert.equal(p.level, level, p.id);
